@@ -6,7 +6,7 @@ Convierte una foto en un movimiento de cámara.
 
 ![La foto de una plaza con una estatua, convertida en una órbita a su alrededor](../../docs/demo.gif)
 
-**[Abre photodolly](https://monlex13.github.io/photodolly/)**, elige una foto y un movimiento, y descarga el MP4. Es gratis, no hace falta cuenta y la foto no sale de tu dispositivo.
+**[Abre photodolly](https://monlex13.github.io/photodolly/)**, elige una foto y un movimiento, y descarga el MP4 o GIF. Es gratis, no hace falta cuenta y la foto no sale de tu dispositivo.
 
 No es un zoom sobre una imagen plana. La página calcula a qué distancia está cada cosa, mueve una cámara por la escena y pinta lo que el sujeto tapaba. Solo pinta lo que la foto necesita y no inventa movimiento: la gente no echa a andar y el agua no fluye.
 
@@ -21,7 +21,9 @@ No es un zoom sobre una imagen plana. La página calcula a qué distancia está 
 | Efecto vértigo | se acerca mientras el objetivo se abre, de modo que el fondo se estira | un solo sujeto delante de un fondo profundo |
 | Zoom brusco | espera y luego se lanza hacia delante | bromas, detalles repentinos |
 
-El control de intensidad ajusta el movimiento del 40% al 160%. Los videos duran 4 segundos a 30 fps, en 9:16, 1:1, 4:5 o 16:9.
+**MP4** · El control de intensidad ajusta el movimiento del 40% al 160%. Los videos duran 4 segundos a 30 fps, en 9:16, 1:1, 4:5 o 16:9.
+
+**GIF** · El GIF dura cuatro segundos y se repite. La cámara recorre el trayecto de ida y vuelta. El lado largo mide 480 píxeles. Solo el MP4 requiere WebCodecs.
 
 ## Qué fotos funcionan bien
 
@@ -31,7 +33,7 @@ Las que tienen un sujeto claro y cierta distancia por detrás. El pelo, el pelaj
 
 Con la primera foto se descargan dos modelos, de 47 o 55 MB según tu tarjeta gráfica. El navegador los guarda, así que la siguiente visita empieza enseguida. En un Mac mini, cada foto tarda entonces unos 6 segundos, y la vista previa y los demás movimientos son instantáneos.
 
-Necesitas un navegador con WebGL 2 y WebCodecs, como una versión reciente de Chrome, Edge o Safari. Está probado en Chrome en un Mac. Debería funcionar en teléfonos, pero eso aún no se ha probado.
+**MP4** · Necesitas un navegador con WebGL 2 y WebCodecs, como una versión reciente de Chrome, Edge o Safari. Está probado en Chrome en un Mac. Debería funcionar en teléfonos, pero eso aún no se ha probado.
 
 ## Cómo funciona
 

@@ -6,7 +6,7 @@ Transformez une photo en mouvement de caméra.
 
 ![La photo d'une place avec une statue, transformée en une orbite autour d'elle](../../docs/demo.gif)
 
-**[Ouvrez photodolly](https://monlex13.github.io/photodolly/)**, choisissez une photo et un mouvement, puis téléchargez le MP4. C'est gratuit, sans compte, et la photo reste sur votre appareil.
+**[Ouvrez photodolly](https://monlex13.github.io/photodolly/)**, choisissez une photo et un mouvement, puis téléchargez le MP4 ou GIF. C'est gratuit, sans compte, et la photo reste sur votre appareil.
 
 Ce n'est pas un zoom sur une image plate. La page évalue la distance de chaque élément, déplace une caméra dans la scène et peint ce que le sujet cachait. Elle ne peint que ce dont la photo a besoin et n'invente pas de mouvement : les gens ne se mettent pas à marcher et l'eau ne coule pas.
 
@@ -21,7 +21,9 @@ Ce n'est pas un zoom sur une image plate. La page évalue la distance de chaque 
 | Effet vertigo | se rapproche pendant que l'objectif s'élargit, ce qui étire l'arrière-plan | un seul sujet devant un arrière-plan profond |
 | Zoom éclair | attend, puis fonce vers l'avant | les blagues, les détails soudains |
 
-Le curseur d'intensité règle le mouvement de 40 % à 160 %. Les vidéos durent 4 secondes à 30 images par seconde, en 9:16, 1:1, 4:5 ou 16:9.
+**MP4** · Le curseur d'intensité règle le mouvement de 40 % à 160 %. Les vidéos durent 4 secondes à 30 images par seconde, en 9:16, 1:1, 4:5 ou 16:9.
+
+**GIF** · Le GIF dure quatre secondes et tourne en boucle. La caméra fait un aller-retour. Le grand côté mesure 480 pixels. Seul le MP4 demande WebCodecs.
 
 ## Les photos qui marchent bien
 
@@ -31,7 +33,7 @@ Celles qui ont un sujet net et de la distance derrière lui. Les cheveux, les po
 
 La première photo déclenche le téléchargement de deux modèles, 47 ou 55 Mo selon votre carte graphique. Le navigateur les conserve, et la visite suivante démarre aussitôt. Sur un Mac mini, une photo prend alors environ 6 secondes, et l'aperçu et les autres mouvements sont instantanés.
 
-Il vous faut un navigateur avec WebGL 2 et WebCodecs, par exemple une version récente de Chrome, Edge ou Safari. L'outil est testé dans Chrome sur un Mac. Il devrait fonctionner sur téléphone, mais ce n'est pas encore testé.
+**MP4** · Il vous faut un navigateur avec WebGL 2 et WebCodecs, par exemple une version récente de Chrome, Edge ou Safari. L'outil est testé dans Chrome sur un Mac. Il devrait fonctionner sur téléphone, mais ce n'est pas encore testé.
 
 ## Comment ça marche
 

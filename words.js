@@ -25,7 +25,7 @@ export const NAMES = {
 export const WORDS = {
   en: {
     title: "Turn one photo into a camera move",
-    description: "Turn one photo into a short MP4 with a real camera move. Free, no account, made in your browser.",
+    description: "Turn one photo into a short MP4 or looping GIF with a real camera move. Free, no account, made in your browser.",
     language: "Language",
     another: "New photo",
     choose: "Choose a photo",
@@ -70,7 +70,7 @@ export const WORDS = {
   },
   "zh-CN": {
     title: "把一张照片变成运镜视频",
-    description: "把一张照片变成带真实运镜的 MP4 短视频。免费，不用注册，在浏览器里完成。",
+    description: "把一张照片变成带真实运镜的 MP4 或 GIF 短视频。免费，不用注册，在浏览器里完成。",
     language: "语言",
     another: "换照片",
     choose: "选择照片",
@@ -115,7 +115,7 @@ export const WORDS = {
   },
   "zh-TW": {
     title: "把一張照片變成運鏡影片",
-    description: "把一張照片變成有真實運鏡的 MP4 短片。免費，不用註冊，在瀏覽器裡完成。",
+    description: "把一張照片變成有真實運鏡的 MP4 或 GIF 短片。免費，不用註冊，在瀏覽器裡完成。",
     language: "語言",
     another: "換照片",
     choose: "選擇照片",
@@ -160,7 +160,7 @@ export const WORDS = {
   },
   ja: {
     title: "1枚の写真をカメラワークのある動画に",
-    description: "1枚の写真から、本格的なカメラワークの短いMP4を作ります。無料、登録不要、ブラウザ内で完結します。",
+    description: "1枚の写真から、本格的なカメラワークの短いMP4 または GIFを作ります。無料、登録不要、ブラウザ内で完結します。",
     language: "言語",
     another: "別の写真",
     choose: "写真を選ぶ",
@@ -205,7 +205,7 @@ export const WORDS = {
   },
   ko: {
     title: "사진 한 장을 움직이는 영상으로",
-    description: "사진 한 장을 실제 카메라처럼 움직이는 짧은 MP4로 만듭니다. 무료, 가입 없이 브라우저에서 만듭니다.",
+    description: "사진 한 장을 실제 카메라처럼 움직이는 짧은 MP4 또는 GIF로 만듭니다. 무료, 가입 없이 브라우저에서 만듭니다.",
     language: "언어",
     another: "새 사진",
     choose: "사진 선택",
@@ -250,7 +250,7 @@ export const WORDS = {
   },
   es: {
     title: "Convierte una foto en un movimiento de cámara",
-    description: "Convierte una foto en un MP4 corto con un movimiento de cámara de verdad. Gratis, sin cuenta, hecho en tu navegador.",
+    description: "Convierte una foto en un MP4 o GIF corto con un movimiento de cámara de verdad. Gratis, sin cuenta, hecho en tu navegador.",
     language: "Idioma",
     another: "Otra foto",
     choose: "Elegir una foto",
@@ -295,7 +295,7 @@ export const WORDS = {
   },
   "pt-BR": {
     title: "Transforme uma foto em um movimento de câmera",
-    description: "Transforme uma foto em um MP4 curto com um movimento de câmera de verdade. Grátis, sem conta, feito no seu navegador.",
+    description: "Transforme uma foto em um MP4 ou GIF curto com um movimento de câmera de verdade. Grátis, sem conta, feito no seu navegador.",
     language: "Idioma",
     another: "Nova foto",
     choose: "Escolher uma foto",
@@ -340,7 +340,7 @@ export const WORDS = {
   },
   fr: {
     title: "Transformez une photo en mouvement de caméra",
-    description: "Transformez une photo en un court MP4 avec un vrai mouvement de caméra. Gratuit, sans compte, créé dans votre navigateur.",
+    description: "Transformez une photo en un court MP4 ou GIF avec un vrai mouvement de caméra. Gratuit, sans compte, créé dans votre navigateur.",
     language: "Langue",
     another: "Autre photo",
     choose: "Choisir une photo",
@@ -385,7 +385,7 @@ export const WORDS = {
   },
   it: {
     title: "Trasforma una foto in un movimento di camera",
-    description: "Trasforma una foto in un breve MP4 con un vero movimento di camera. Gratis, senza account, creato nel tuo browser.",
+    description: "Trasforma una foto in un breve MP4 o GIF con un vero movimento di camera. Gratis, senza account, creato nel tuo browser.",
     language: "Lingua",
     another: "Nuova foto",
     choose: "Scegli una foto",
@@ -430,7 +430,7 @@ export const WORDS = {
   },
   de: {
     title: "Aus einem Foto wird eine Kamerafahrt",
-    description: "Mach aus einem Foto ein kurzes MP4 mit echter Kamerafahrt. Kostenlos, ohne Konto, direkt in deinem Browser.",
+    description: "Mach aus einem Foto ein kurzes MP4 oder GIF mit echter Kamerafahrt. Kostenlos, ohne Konto, direkt in deinem Browser.",
     language: "Sprache",
     another: "Neues Foto",
     choose: "Foto wählen",
@@ -475,7 +475,7 @@ export const WORDS = {
   },
   nl: {
     title: "Maak van één foto een camerabeweging",
-    description: "Maak van één foto een korte MP4 met een echte camerabeweging. Gratis, zonder account, gemaakt in je browser.",
+    description: "Maak van één foto een korte MP4 of GIF met een echte camerabeweging. Gratis, zonder account, gemaakt in je browser.",
     language: "Taal",
     another: "Nieuwe foto",
     choose: "Kies een foto",
@@ -520,7 +520,7 @@ export const WORDS = {
   },
   pl: {
     title: "Zrób ruch kamery z jednego zdjęcia",
-    description: "Zamień jedno zdjęcie w krótki film MP4 z prawdziwym ruchem kamery. Za darmo, bez konta, w twojej przeglądarce.",
+    description: "Zamień jedno zdjęcie w krótki film MP4 lub GIF z prawdziwym ruchem kamery. Za darmo, bez konta, w twojej przeglądarce.",
     language: "Język",
     another: "Nowe zdjęcie",
     choose: "Wybierz zdjęcie",
@@ -565,7 +565,7 @@ export const WORDS = {
   },
   tr: {
     title: "Tek fotoğrafı kamera hareketine dönüştürün",
-    description: "Tek bir fotoğrafı gerçek kamera hareketi olan kısa bir MP4'e dönüştürün. Ücretsiz, hesapsız, tarayıcınızda hazırlanır.",
+    description: "Tek bir fotoğrafı gerçek kamera hareketi olan kısa bir MP4 veya GIF'e dönüştürün. Ücretsiz, hesapsız, tarayıcınızda hazırlanır.",
     language: "Dil",
     another: "Yeni fotoğraf",
     choose: "Fotoğraf seç",
@@ -610,7 +610,7 @@ export const WORDS = {
   },
   ru: {
     title: "Из одного фото в видео с движением камеры",
-    description: "Короткое MP4 из одного фото с настоящим движением камеры. Бесплатно, без регистрации, прямо в браузере.",
+    description: "Короткое MP4 или GIF из одного фото с настоящим движением камеры. Бесплатно, без регистрации, прямо в браузере.",
     language: "Язык",
     another: "Новое фото",
     choose: "Выбрать фото",
@@ -655,7 +655,7 @@ export const WORDS = {
   },
   uk: {
     title: "З одного фото у відео з рухом камери",
-    description: "Коротке MP4 з одного фото зі справжнім рухом камери. Безкоштовно, без реєстрації, просто у браузері.",
+    description: "Коротке MP4 або GIF з одного фото зі справжнім рухом камери. Безкоштовно, без реєстрації, просто у браузері.",
     language: "Мова",
     another: "Нове фото",
     choose: "Вибрати фото",
@@ -700,7 +700,7 @@ export const WORDS = {
   },
   id: {
     title: "Ubah satu foto jadi video bergerak",
-    description: "Ubah satu foto jadi MP4 pendek dengan gerakan kamera sungguhan. Gratis, tanpa akun, dibuat di browser Anda.",
+    description: "Ubah satu foto jadi MP4 atau GIF pendek dengan gerakan kamera sungguhan. Gratis, tanpa akun, dibuat di browser Anda.",
     language: "Bahasa",
     another: "Foto baru",
     choose: "Pilih foto",
@@ -745,7 +745,7 @@ export const WORDS = {
   },
   vi: {
     title: "Biến một tấm ảnh thành video chuyển động",
-    description: "Biến một tấm ảnh thành video MP4 ngắn với chuyển động máy quay thật. Miễn phí, không cần tài khoản, làm ngay trong trình duyệt.",
+    description: "Biến một tấm ảnh thành video MP4 hoặc GIF ngắn với chuyển động máy quay thật. Miễn phí, không cần tài khoản, làm ngay trong trình duyệt.",
     language: "Ngôn ngữ",
     another: "Ảnh mới",
     choose: "Chọn ảnh",
@@ -790,7 +790,7 @@ export const WORDS = {
   },
   hi: {
     title: "एक फ़ोटो को कैमरा मूव में बदलें",
-    description: "एक फ़ोटो से असली कैमरा मूव वाला छोटा MP4 बनाएँ। मुफ़्त, बिना अकाउंट, आपके ब्राउज़र में ही।",
+    description: "एक फ़ोटो से असली कैमरा मूव वाला छोटा MP4 या GIF बनाएँ। मुफ़्त, बिना अकाउंट, आपके ब्राउज़र में ही।",
     language: "भाषा",
     another: "नई फ़ोटो",
     choose: "फ़ोटो चुनें",
@@ -835,7 +835,7 @@ export const WORDS = {
   },
   ar: {
     title: "حوّل صورة واحدة إلى حركة كاميرا",
-    description: "حوّل صورة واحدة إلى فيديو MP4 قصير بحركة كاميرا حقيقية. مجانًا، بلا حساب، ويُصنع داخل متصفحك.",
+    description: "حوّل صورة واحدة إلى فيديو MP4 أو GIF قصير بحركة كاميرا حقيقية. مجانًا، بلا حساب، ويُصنع داخل متصفحك.",
     language: "اللغة",
     another: "صورة جديدة",
     choose: "اختر صورة",
@@ -880,7 +880,7 @@ export const WORDS = {
   },
   fa: {
     title: "از یک عکس، حرکت دوربین بسازید",
-    description: "از یک عکس، یک MP4 کوتاه با حرکت واقعی دوربین بسازید. رایگان، بدون حساب کاربری، داخل مرورگر خودتان.",
+    description: "از یک عکس، یک MP4 یا GIF کوتاه با حرکت واقعی دوربین بسازید. رایگان، بدون حساب کاربری، داخل مرورگر خودتان.",
     language: "زبان",
     another: "عکس جدید",
     choose: "انتخاب عکس",
@@ -925,7 +925,7 @@ export const WORDS = {
   },
   th: {
     title: "เปลี่ยนรูปเดียวให้กล้องเคลื่อนไหว",
-    description: "เปลี่ยนรูปเดียวเป็น MP4 สั้นๆ ที่กล้องเคลื่อนไหวจริง ฟรี ไม่ต้องมีบัญชี ทำในเบราว์เซอร์ของคุณ",
+    description: "เปลี่ยนรูปเดียวเป็น MP4 หรือ GIF สั้นๆ ที่กล้องเคลื่อนไหวจริง ฟรี ไม่ต้องมีบัญชี ทำในเบราว์เซอร์ของคุณ",
     language: "ภาษา",
     another: "รูปใหม่",
     choose: "เลือกรูป",

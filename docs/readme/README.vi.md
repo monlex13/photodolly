@@ -6,7 +6,7 @@ Biến một tấm ảnh thành video có chuyển động máy quay.
 
 ![Ảnh một quảng trường có tượng, được biến thành cú máy xoay quanh bức tượng](../../docs/demo.gif)
 
-**[Mở photodolly](https://monlex13.github.io/photodolly/)**, chọn ảnh và kiểu chuyển động, rồi tải MP4 về. Miễn phí, không cần tài khoản, và ảnh không rời khỏi thiết bị của bạn.
+**[Mở photodolly](https://monlex13.github.io/photodolly/)**, chọn ảnh và kiểu chuyển động, rồi tải MP4 hoặc GIF về. Miễn phí, không cần tài khoản, và ảnh không rời khỏi thiết bị của bạn.
 
 Đây không phải là phóng to một bức ảnh phẳng. Trang web ước tính mọi thứ trong ảnh ở xa bao nhiêu, đưa máy quay đi trong khung cảnh và vẽ thêm phần bị chủ thể che khuất. Nó chỉ vẽ những gì tấm ảnh cần và không tự bịa ra chuyển động: người không bước đi và nước không chảy.
 
@@ -21,7 +21,9 @@ Biến một tấm ảnh thành video có chuyển động máy quay.
 | Dolly zoom | tiến lại gần trong khi góc ống kính mở rộng, nên hậu cảnh bị kéo giãn | một chủ thể đứng trước hậu cảnh sâu |
 | Crash zoom | chờ một chút rồi lao vào | cảnh hài, chi tiết bất ngờ |
 
-Thanh cường độ chỉnh mức chuyển động từ 40% đến 160%. Video dài 4 giây ở 30 fps, theo tỉ lệ 9:16, 1:1, 4:5 hoặc 16:9.
+**MP4** · Thanh cường độ chỉnh mức chuyển động từ 40% đến 160%. Video dài 4 giây ở 30 fps, theo tỉ lệ 9:16, 1:1, 4:5 hoặc 16:9.
+
+**GIF** · GIF lặp lại sau bốn giây. Máy quay di chuyển rồi quay về điểm đầu. Cạnh dài có 480 điểm ảnh. Chỉ MP4 cần WebCodecs.
 
 ## Ảnh nào cho kết quả đẹp
 
@@ -31,7 +33,7 @@ Thanh cường độ chỉnh mức chuyển động từ 40% đến 160%. Video 
 
 Ở tấm ảnh đầu tiên, trang sẽ tải về hai mô hình, 47 hoặc 55 MB tùy card đồ họa của bạn. Trình duyệt giữ lại chúng, nên lần sau chạy được ngay. Trên Mac mini, sau đó mỗi ảnh mất khoảng 6 giây, còn bản xem trước và các kiểu chuyển động khác hiện ra tức thì.
 
-Bạn cần trình duyệt có WebGL 2 và WebCodecs, chẳng hạn Chrome, Edge hoặc Safari bản mới. Đã thử trên Chrome ở máy Mac. Trên điện thoại chắc cũng chạy được, nhưng chưa thử.
+**MP4** · Bạn cần trình duyệt có WebGL 2 và WebCodecs, chẳng hạn Chrome, Edge hoặc Safari bản mới. Đã thử trên Chrome ở máy Mac. Trên điện thoại chắc cũng chạy được, nhưng chưa thử.
 
 ## Cách hoạt động
 

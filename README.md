@@ -6,7 +6,7 @@ Turn one photo into a camera move.
 
 ![A photo of a square with a statue, turned into an orbit around it](docs/demo.gif)
 
-**[Open photodolly](https://monlex13.github.io/photodolly/)**, choose a photo and a move, and download the MP4. It is free, there is no account, and the photo stays on your device.
+**[Open photodolly](https://monlex13.github.io/photodolly/)**, choose a photo and a move, and download an MP4 video or a looping GIF. It is free, there is no account, and the photo stays on your device.
 
 This is not a zoom on a flat picture. The page works out how far away everything is, moves a camera through the scene, and paints what was hidden behind the subject. It draws only what the photo needs and doesn't invent motion: people don't start walking and water doesn't flow.
 
@@ -21,7 +21,11 @@ This is not a zoom on a flat picture. The page works out how far away everything
 | Vertigo | comes closer while the lens widens, so the background stretches | one subject in front of a deep background |
 | Crash zoom | waits, then rushes in | jokes, sudden details |
 
-The strength slider scales a move from 40% to 160%. Videos are 4 seconds at 30 fps, in 9:16, 1:1, 4:5 or 16:9.
+Set the strength from 40% to 160% and choose 9:16, 1:1, 4:5 or 16:9.
+
+**MP4** · Download four seconds of video at 30 frames per second.
+
+**GIF** · Choose Download GIF for a four-second loop. The camera follows your move and returns to the start. The long side is 480 pixels.
 
 ## What works well
 
@@ -31,7 +35,7 @@ Photos with a clear subject and some distance behind it. Hair, fur, thin branche
 
 The first photo downloads two models, 47 or 55 MB depending on your graphics card. The browser keeps them, so the next visit starts at once. On a Mac mini a photo then takes about 6 seconds, and the preview and other moves are instant.
 
-You need a browser with WebGL 2 and WebCodecs, such as a recent Chrome, Edge or Safari. It is tested in Chrome on a Mac. It should work on phones, but that isn't tested yet.
+Both formats need WebGL 2. MP4 also needs WebCodecs. Use a recent version of Chrome, Edge or Safari. It is tested in Chrome on a Mac. It should work on phones, but that isn't tested yet.
 
 ## How it works
 

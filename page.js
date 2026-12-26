@@ -3,6 +3,7 @@ import { sharpen, split } from "./relief.js";
 import { scene } from "./scene.js";
 import { MOVES } from "./moves.js";
 import { encode } from "./export.js";
+import { encodeGif } from "./gif.js";
 import { NAMES, WORDS, choose } from "./words.js";
 
 const SHAPES = { "9:16": [1080, 1920], "1:1": [1080, 1080], "4:5": [1080, 1350], "16:9": [1920, 1080] };
@@ -25,9 +26,12 @@ let picks = 0, shown = 0, job = 0;
 let photo = null, name = "photo", parts = null, live = null;
 let moveId = Object.keys(MOVES)[0], shape = "9:16", shapeChosen = false, strength = 1;
 let playing = false, dirty = false, at = 0, began = 0;
-let saving = null, percent = 0, loaded = false;
+let saving = null, format = "mp4", percent = 0, loaded = false;
 
-const fillIn = ([key, values = {}]) => word[key].replace(/\{(\w+)\}/g, (all, each) => values[each] ?? all);
+const fillIn = ([key, values = {}]) => {
+  const text = ["making", "noVideo", "stopped"].includes(key) ? word[key].replaceAll("MP4", format.toUpperCase()) : word[key];
+  return text.replace(/\{(\w+)\}/g, (all, each) => values[each] ?? all);
+};
 
 function say(key, values) {
   message = key ? [key, values] : null;
@@ -57,8 +61,11 @@ function speak(tag) {
 }
 
 function showSave() {
-  $("save").textContent = saving ? fillIn(["stop", { n: percent }]) : word.save;
-  $("save").disabled = !live;
+  for (const [id, type] of [["save", "mp4"], ["gif", "gif"]]) {
+    const active = saving && format === type;
+    $(id).textContent = active ? fillIn(["stop", { n: percent }]) : word.save.replace("MP4", type.toUpperCase());
+    $(id).disabled = !active && (!live || Boolean(saving));
+  }
 }
 
 function showPlay() {
@@ -257,13 +264,17 @@ function takeFile(file) {
   take(async () => file, title || "photo", "notPicture");
 }
 
-async function save() {
+async function save(type) {
   if (saving) return saving.abort();
   if (!live) return;
+  format = type;
   const mine = job, controller = new AbortController();
-  const move = MOVES[moveId], amount = strength, file = `${name}-${moveId}.mp4`;
+  const move = MOVES[moveId], amount = strength, file = `${name}-${moveId}.${type}`;
   const canvas = document.createElement("canvas");
-  [canvas.width, canvas.height] = SHAPES[shape];
+  const [width, height] = SHAPES[shape];
+  const scale = type === "gif" ? 480 / Math.max(width, height) : 1;
+  canvas.width = Math.round(width * scale);
+  canvas.height = Math.round(height * scale);
   saving = controller;
   percent = 0;
   showSave();
@@ -271,7 +282,8 @@ async function save() {
   let film;
   try {
     film = scene(canvas, parts);
-    const blob = await encode({
+    const write = type === "gif" ? encodeGif : encode;
+    const blob = await write({
       canvas,
       draw: (t) => film.draw(move.at(t, amount)),
       seconds: move.seconds,
@@ -383,7 +395,8 @@ $("retry").onclick = () => {
   $("moves").querySelector("[aria-pressed=true]").focus();
   develop();
 };
-$("save").onclick = save;
+$("save").onclick = () => save("mp4");
+$("gif").onclick = () => save("gif");
 
 $("view").addEventListener("webglcontextlost", (event) => {
   event.preventDefault();

@@ -6,7 +6,7 @@ Zrób ruch kamery z jednego zdjęcia.
 
 ![Zdjęcie placu z pomnikiem zamienione w okrążenie pomnika](../../docs/demo.gif)
 
-**[Otwórz photodolly](https://monlex13.github.io/photodolly/)**, wybierz zdjęcie i ruch, a potem pobierz MP4. Jest za darmo, nie trzeba zakładać konta, a zdjęcie zostaje na twoim urządzeniu.
+**[Otwórz photodolly](https://monlex13.github.io/photodolly/)**, wybierz zdjęcie i ruch, a potem pobierz MP4 lub GIF. Jest za darmo, nie trzeba zakładać konta, a zdjęcie zostaje na twoim urządzeniu.
 
 To nie jest zbliżenie płaskiego obrazka. Strona ustala, jak daleko znajduje się każdy element, przesuwa kamerę przez scenę i domalowuje to, co było zasłonięte przez główny obiekt. Rysuje tylko to, czego wymaga zdjęcie, i nie wymyśla ruchu: ludzie nie zaczynają chodzić, a woda nie płynie.
 
@@ -21,7 +21,9 @@ To nie jest zbliżenie płaskiego obrazka. Strona ustala, jak daleko znajduje si
 | Efekt Vertigo | przybliża się, a jednocześnie obiektyw obejmuje coraz szerszy kąt, więc tło się rozciąga | jednego obiektu na tle z dużą głębią |
 | Crash zoom | czeka, a potem gwałtownie się przybliża | żartów, nagłych szczegółów |
 
-Suwak siły skaluje ruch od 40% do 160%. Filmy trwają 4 sekundy przy 30 fps, w formacie 9:16, 1:1, 4:5 lub 16:9.
+**MP4** · Suwak siły skaluje ruch od 40% do 160%. Filmy trwają 4 sekundy przy 30 fps, w formacie 9:16, 1:1, 4:5 lub 16:9.
+
+**GIF** · GIF trwa cztery sekundy i odtwarza się w pętli. Kamera pokonuje trasę tam i z powrotem. Dłuższy bok ma 480 pikseli. Tylko MP4 wymaga WebCodecs.
 
 ## Co wychodzi dobrze
 
@@ -31,7 +33,7 @@ Zdjęcia z wyraźnym głównym obiektem i pewną przestrzenią za nim. Włosy, s
 
 Przy pierwszym zdjęciu pobierają się dwa modele, 47 lub 55 MB, zależnie od karty graficznej. Przeglądarka je zapamiętuje, więc przy następnej wizycie można zacząć od razu. Na Macu mini jedno zdjęcie zajmuje potem około 6 sekund, a podgląd i pozostałe ruchy pojawiają się natychmiast.
 
-Potrzebna jest przeglądarka z WebGL 2 i WebCodecs, na przykład aktualny Chrome, Edge lub Safari. Strona jest przetestowana w Chrome na Macu. Na telefonach powinna działać, ale nie zostało to jeszcze sprawdzone.
+**MP4** · Potrzebna jest przeglądarka z WebGL 2 i WebCodecs, na przykład aktualny Chrome, Edge lub Safari. Strona jest przetestowana w Chrome na Macu. Na telefonach powinna działać, ale nie zostało to jeszcze sprawdzone.
 
 ## Jak to działa
 

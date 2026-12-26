@@ -6,7 +6,7 @@ Tek bir fotoğrafı kamera hareketine dönüştürün.
 
 ![Heykelli bir meydan fotoğrafı, heykelin çevresinde dönen bir çekime dönüşmüş](../../docs/demo.gif)
 
-**[photodolly'yi açın](https://monlex13.github.io/photodolly/)**, bir fotoğraf ve bir hareket seçin, MP4'ü indirin. Ücretsizdir, hesap gerekmez ve fotoğraf cihazınızda kalır.
+**[photodolly'yi açın](https://monlex13.github.io/photodolly/)**, bir fotoğraf ve bir hareket seçin, MP4 veya GIF'ü indirin. Ücretsizdir, hesap gerekmez ve fotoğraf cihazınızda kalır.
 
 Bu, düz bir resme yapılan bir zoom değildir. Sayfa her şeyin ne kadar uzakta olduğunu hesaplar, sahnenin içinde bir kamera gezdirir ve konunun arkasında gizli kalan yerleri boyar. Yalnızca fotoğrafın gerektirdiğini çizer ve hareket uydurmaz: insanlar yürümeye başlamaz, su akmaz.
 
@@ -21,7 +21,9 @@ Bu, düz bir resme yapılan bir zoom değildir. Sayfa her şeyin ne kadar uzakta
 | Vertigo efekti | mercek genişlerken yakınlaşır, böylece arka plan esner | derin bir arka planın önündeki tek bir konu |
 | Ani zoom | bekler, sonra hızla yaklaşır | şakalar, birden beliren ayrıntılar |
 
-Güç kaydırıcısı bir hareketi %40 ile %160 arasında ölçekler. Videolar 30 fps hızında 4 saniyedir ve 9:16, 1:1, 4:5 veya 16:9 biçimindedir.
+**MP4** · Güç kaydırıcısı bir hareketi %40 ile %160 arasında ölçekler. Videolar 30 fps hızında 4 saniyedir ve 9:16, 1:1, 4:5 veya 16:9 biçimindedir.
+
+**GIF** · GIF dört saniyelik bir döngüdür. Kamera hareketi tamamlayıp geri döner. Uzun kenar 480 pikseldir. Yalnızca MP4 için WebCodecs gerekir.
 
 ## Neler iyi sonuç verir
 
@@ -31,7 +33,7 @@ Konusu belli olan ve konunun arkasında biraz mesafe bulunan fotoğraflar. Saç,
 
 İlk fotoğrafta iki model indirilir; boyutu ekran kartınıza göre 47 veya 55 MB'tır. Tarayıcı bunları saklar, böylece bir sonraki ziyaretinizde hemen başlarsınız. Bundan sonra bir Mac mini'de bir fotoğraf yaklaşık 6 saniye sürer, önizleme ve diğer hareketler ise anında gelir.
 
-WebGL 2 ve WebCodecs destekleyen bir tarayıcı gerekir, örneğin güncel bir Chrome, Edge veya Safari. Mac üzerinde Chrome'da test edilmiştir. Telefonlarda da çalışması beklenir, ancak henüz test edilmemiştir.
+**MP4** · WebGL 2 ve WebCodecs destekleyen bir tarayıcı gerekir, örneğin güncel bir Chrome, Edge veya Safari. Mac üzerinde Chrome'da test edilmiştir. Telefonlarda da çalışması beklenir, ancak henüz test edilmemiştir.
 
 ## Nasıl çalışır
 

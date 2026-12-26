@@ -1,6 +1,6 @@
 # photodolly
 
-One photo goes in, a short MP4 with a camera move comes out. All of it runs in the browser.
+One photo goes in, a short MP4 or looping GIF with a camera move comes out. All of it runs in the browser.
 
 Read `CONTRACT.md` first: it lists the files, what every module takes and returns, and the rules for the page.
 

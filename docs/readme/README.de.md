@@ -6,7 +6,7 @@ Aus einem Foto wird eine Kamerafahrt.
 
 ![Das Foto eines Platzes mit einer Statue, daraus eine Kreisfahrt um die Statue](../../docs/demo.gif)
 
-**[Öffne photodolly](https://monlex13.github.io/photodolly/)**, wähle ein Foto und eine Kamerabewegung und lade das MP4 herunter. Es ist kostenlos, du brauchst kein Konto, und das Foto bleibt auf deinem Gerät.
+**[Öffne photodolly](https://monlex13.github.io/photodolly/)**, wähle ein Foto und eine Kamerabewegung und lade das MP4 oder GIF herunter. Es ist kostenlos, du brauchst kein Konto, und das Foto bleibt auf deinem Gerät.
 
 Das ist kein Zoom auf ein flaches Bild. Die Seite ermittelt, wie weit alles entfernt ist, bewegt eine Kamera durch die Szene und malt aus, was hinter dem Motiv verborgen war. Sie zeichnet nur, was das Foto braucht, und erfindet keine Bewegung: Menschen fangen nicht an zu laufen und Wasser fließt nicht.
 
@@ -21,7 +21,9 @@ Das ist kein Zoom auf ein flaches Bild. Die Seite ermittelt, wie weit alles entf
 | Vertigo-Effekt | kommt näher, während der Bildwinkel größer wird, sodass sich der Hintergrund dehnt | ein einzelnes Motiv vor einem tiefen Hintergrund |
 | Crash-Zoom | wartet und rast dann heran | Witze, plötzliche Details |
 
-Der Regler für die Stärke skaliert eine Bewegung von 40% bis 160%. Videos dauern 4 Sekunden bei 30 fps, in 9:16, 1:1, 4:5 oder 16:9.
+**MP4** · Der Regler für die Stärke skaliert eine Bewegung von 40% bis 160%. Videos dauern 4 Sekunden bei 30 fps, in 9:16, 1:1, 4:5 oder 16:9.
+
+**GIF** · Mit GIF herunterladen entsteht eine viersekündige Schleife. Die Kamera fährt hin und zurück. Die lange Seite hat 480 Pixel. Nur MP4 braucht WebCodecs.
 
 ## Was gut funktioniert
 
@@ -31,7 +33,7 @@ Fotos mit einem klaren Motiv und etwas Abstand dahinter. Haare, Fell, dünne Äs
 
 Beim ersten Foto werden zwei Modelle heruntergeladen, je nach Grafikkarte 47 oder 55 MB. Der Browser behält sie, sodass es beim nächsten Besuch sofort losgeht. Auf einem Mac mini dauert ein Foto dann etwa 6 Sekunden, und die Vorschau und die anderen Bewegungen sind sofort da.
 
-Du brauchst einen Browser mit WebGL 2 und WebCodecs, zum Beispiel ein aktuelles Chrome, Edge oder Safari. Getestet ist die Seite in Chrome auf einem Mac. Auf Handys sollte sie funktionieren, das ist aber noch nicht getestet.
+**MP4** · Du brauchst einen Browser mit WebGL 2 und WebCodecs, zum Beispiel ein aktuelles Chrome, Edge oder Safari. Getestet ist die Seite in Chrome auf einem Mac. Auf Handys sollte sie funktionieren, das ist aber noch nicht getestet.
 
 ## So funktioniert es
 

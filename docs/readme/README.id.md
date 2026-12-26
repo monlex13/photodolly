@@ -6,7 +6,7 @@ Ubah satu foto jadi video dengan gerakan kamera.
 
 ![Foto alun-alun dengan patung, diubah menjadi gerakan orbit mengelilinginya](../../docs/demo.gif)
 
-**[Buka photodolly](https://monlex13.github.io/photodolly/)**, pilih foto dan gerakan kamera, lalu unduh MP4-nya. Gratis, tanpa akun, dan foto tetap di perangkat Anda.
+**[Buka photodolly](https://monlex13.github.io/photodolly/)**, pilih foto dan gerakan kamera, lalu unduh MP4 atau GIF-nya. Gratis, tanpa akun, dan foto tetap di perangkat Anda.
 
 Ini bukan sekadar zoom pada gambar datar. Halaman ini memperkirakan jarak semua yang ada di foto, menggerakkan kamera di dalam adegan, lalu melukis bagian yang tadinya tertutup objek utama. Yang dilukis hanya bagian yang diperlukan foto itu, dan tidak ada gerakan yang dikarang: orang tidak mendadak berjalan dan air tidak mengalir.
 
@@ -21,7 +21,9 @@ Ini bukan sekadar zoom pada gambar datar. Halaman ini memperkirakan jarak semua 
 | Dolly zoom | mendekat sambil sudut lensa melebar, sehingga latar belakang tampak meregang | satu objek dengan latar belakang yang jauh |
 | Crash zoom | diam sebentar, lalu melesat mendekat | lelucon, detail yang muncul tiba-tiba |
 
-Penggeser kekuatan mengatur besar gerakan dari 40% sampai 160%. Video berdurasi 4 detik pada 30 fps, dalam rasio 9:16, 1:1, 4:5, atau 16:9.
+**MP4** · Penggeser kekuatan mengatur besar gerakan dari 40% sampai 160%. Video berdurasi 4 detik pada 30 fps, dalam rasio 9:16, 1:1, 4:5, atau 16:9.
+
+**GIF** · GIF berulang setiap empat detik. Kamera bergerak lalu kembali. Sisi panjangnya 480 piksel. Hanya MP4 yang memerlukan WebCodecs.
 
 ## Foto yang hasilnya bagus
 
@@ -31,7 +33,7 @@ Foto dengan objek utama yang jelas dan ada jarak di belakangnya. Rambut, bulu, r
 
 Foto pertama akan mengunduh dua model, 47 atau 55 MB tergantung kartu grafis Anda. Browser menyimpannya, jadi pada kunjungan berikutnya bisa langsung mulai. Di Mac mini, satu foto lalu butuh sekitar 6 detik, sedangkan pratinjau dan gerakan lain langsung tampil.
 
-Anda perlu browser yang mendukung WebGL 2 dan WebCodecs, misalnya Chrome, Edge, atau Safari versi baru. Sudah diuji di Chrome pada Mac. Seharusnya juga jalan di ponsel, tetapi belum diuji.
+**MP4** · Anda perlu browser yang mendukung WebGL 2 dan WebCodecs, misalnya Chrome, Edge, atau Safari versi baru. Sudah diuji di Chrome pada Mac. Seharusnya juga jalan di ponsel, tetapi belum diuji.
 
 ## Cara kerjanya
 

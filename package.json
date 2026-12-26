@@ -1,0 +1,1 @@
+{ "name": "photodolly", "version": "0.1.0", "description": "Turn one photo into a camera move, in the browser", "type": "module", "license": "MIT", "repository": "github:monlex13/photodolly", "scripts": { "test": "node --test" } }

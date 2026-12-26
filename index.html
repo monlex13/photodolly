@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval' blob:; style-src 'self'; img-src 'self' blob: data:; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net https://huggingface.co https://*.hf.co blob: data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141210">
+<title>photodolly: turn one photo into a camera move</title>
+<meta name="description" content="Turn one photo into a short MP4 with a real camera move. Free, no account, made in your browser.">
+<meta property="og:title" content="Turn one photo into a camera move">
+<meta property="og:description" content="Free, no account, and the photo stays on your device.">
+<meta property="og:image" content="https://monlex13.github.io/photodolly/docs/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141210'/%3E%3Cpath d='M5 9Q16 31 27 9' fill='none' stroke='%23ffb454' stroke-width='3'/%3E%3Ccircle cx='16' cy='9' r='3' fill='%23f3ede2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="page.css">
+<script type="module" src="page.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./">photodolly</a>
+  <div class="tools">
+    <a class="plain" href="https://github.com/monlex13/photodolly">GitHub</a>
+    <button type="button" class="plain" id="another" data-word="another" hidden>New photo</button>
+    <select id="language" data-label="language" aria-label="Language" hidden></select>
+  </div>
+</header>
+<main>
+  <h1 data-word="title">Turn one photo into a camera move</h1>
+  <p id="note" role="alert"></p>
+  <input type="file" id="file" accept="image/*" hidden>
+
+  <section id="start">
+    <button type="button" id="drop">
+      <strong data-word="choose">Choose a photo</strong>
+      <span data-word="drop">or drop it here, or paste it</span>
+    </button>
+    <p class="private" data-word="private">Your photo stays on this device.</p>
+    <p class="hint" data-word="samples">Or try one of these</p>
+    <div id="samples">
+      <button type="button" data-sample="square"><img src="docs/samples/square.jpg" data-alt="sampleSquare" alt="Sample photo of a square"></button>
+      <button type="button" data-sample="cat"><img src="docs/samples/cat.jpg" data-alt="sampleCat" alt="Sample photo of a cat"></button>
+      <button type="button" data-sample="bench"><img src="docs/samples/bench.jpg" data-alt="sampleBench" alt="Sample photo of a bench"></button>
+    </div>
+  </section>
+  <figure id="show">
+    <video id="demo" src="docs/demo.mp4" poster="docs/demo.jpg" width="720" height="900" muted loop playsinline preload="metadata" data-label="demo" aria-label="Example: a photo of a square turned into a camera move"></video>
+    <figcaption data-word="demoNote">Made here from the first photo.</figcaption>
+  </figure>
+
+  <section id="editor" hidden>
+    <div class="monitor">
+      <button type="button" id="preview" aria-label="Play preview" disabled>
+        <canvas id="still"></canvas>
+        <canvas id="view" hidden></canvas>
+        <span id="play" data-word="play" hidden>Play</span>
+      </button>
+    </div>
+    <div class="controls">
+      <div class="state">
+        <p id="status" role="status"></p>
+        <button type="button" class="plain" id="retry" data-word="retry" hidden>Try again</button>
+      </div>
+      <div role="group" aria-labelledby="movesName">
+        <p class="hint" id="movesName" data-word="move">Camera move</p>
+        <div id="moves"></div>
+      </div>
+      <div>
+        <p class="hint split"><label for="strength" data-word="strength">Strength</label><output id="amount" for="strength">100%</output></p>
+        <input type="range" id="strength" min="0.4" max="1.6" step="0.05" value="1">
+      </div>
+      <div role="group" aria-labelledby="shapesName">
+        <p class="hint" id="shapesName" data-word="shape">Shape</p>
+        <div id="shapes" dir="ltr">
+          <button type="button" data-shape="9:16">9:16</button>
+          <button type="button" data-shape="1:1">1:1</button>
+          <button type="button" data-shape="4:5">4:5</button>
+          <button type="button" data-shape="16:9">16:9</button>
+        </div>
+      </div>
+      <button type="button" id="save" disabled>Download MP4</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>
